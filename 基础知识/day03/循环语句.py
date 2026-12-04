@@ -30,6 +30,13 @@ for...in...循环
 #     # print(get_suffix_words(i))
 #     print(str(i) + (" foo" if i%3==0 else "") + (" baz" if i%5==0 else "") + (" biz" if i%7==0 else ""))
 
+# for n in range(10):
+#     # 执行break跳出循环之后，else将不执行
+#     if n == 3: break
+#     print(n, end=" ")
+# else:
+#     print("else语句执行了")
+
 """
 while循环
 """
