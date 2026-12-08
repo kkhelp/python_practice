@@ -4,8 +4,8 @@
 @Desc: 字符串str
 创建字符串：
 """
-str1 = "12"
-print(bool(''))
+# str1 = "12"
+# print(bool(''))
 
 str1 = "Hello_Python"
 
@@ -77,6 +77,12 @@ print(str2.replace("a", "0", 1))
 # | str.endswith(x[,start][,end])   | 检查字符串是否以x结尾，可指定字符串开始结束范围              |
 # | str.isspace()                   | 检查字符串是否非空且只包含空白                               |
 
+
+str1 = "abc"
+# str.center()
+new_str1 = str1.center(10, "=")
+# 字符串居中对齐，其余位置填充指定符号
+print(new_str1, "|str.center ") # ===abc====
 
 
 """

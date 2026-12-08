@@ -11,3 +11,4 @@ def get_random_numbers(start = 0, stop = 100, length = 10):
     if start >= stop: raise ValueError("取值范围异常")
     if length <= 0: raise ValueError("传参 length 应该大于 0")
     return [randint(1, 100) for n in range(length)]
+

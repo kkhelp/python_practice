@@ -64,7 +64,10 @@ def update_book_id():
 
 # 查询所有的图书
 def get_all_book():
-    for n in books_list:
+    if not books_list: return print("图书数据为空...")
+    # 如果需要可以依据编号、书名、作者、价格进行排序
+    for n in sorted(books_list, key=lambda k: k["book_id"]):
+    # for n in books_list:
         print(f"编号:{n["book_id"]} 书名:{n["book_name"]} 作者:{n["book_author"]} 价格:{n["book_price"]}")
 
 # 根据id查询图书
@@ -112,7 +115,8 @@ while flag:
         case '6': # 退出系统
             print("欢迎您下次再来")
             flag = False
-    pass
+        case _:
+            print("没有这个操作序列...")
 
 
 

@@ -1,0 +1,167 @@
+
+方法	参数	返回值	说明
+append(x)
+x: 任意对象	None
+在列表末尾添加单个元素 x。如果 x 是一个列表，它会被当作一个整体添加进去。
+
+extend(iterable)
+iterable: 可迭代对象（如列表、元组、字符串）	None
+将 iterable 中的所有元素逐个添加到列表末尾，实现“扩展”而非“嵌套”。
+
+insert(i, x)	i: 索引位置
+x: 任意对象	None	在索引 i 之前插入元素 x。如果 i 大于列表长度，则插入到末尾；如果 i 为负数，则从末尾开始计算位置。
+remove(x)	x: 要移除的值	None	移除列表中第一个值为 x 的元素。如果列表中不存在 x，会引发 ValueError。
+pop(i=-1)	i: 可选，要移除并返回的元素的索引，默认为 -1（最后一个元素）	被移除的元素	移除并返回指定索引 i 处的元素。如果列表为空或索引越界，会引发 IndexError。
+clear()	无	None	移除列表中的所有元素，使列表变为空列表 []，但列表对象本身仍然存在。
+index(x, start, end)	x: 要查找的值
+start, end: 可选，搜索范围（切片语义）	int（索引值）	返回 x 在列表中首次出现的索引。若不存在则引发 ValueError。start 和 end 用于限定搜索范围，但返回的索引是相对于整个列表的绝对位置。
+count(x)	x: 要统计的值	int（出现次数）	返回元素 x 在列表中出现的次数。如果 x 不存在，返回 0。
+sort(*, key=None, reverse=False)	仅限关键字参数：
+key: 排序函数
+reverse: 是否降序（默认 False）	None	就地对列表进行排序。key 接受一个函数，用于从每个元素中提取比较键（例如 key=str.lower 或 key=len）。
+reverse()	无	None	就地反转列表中的元素顺序。
+copy()	无	新的列表对象	返回列表的一个浅拷贝。等价于 a[:]。对于嵌套的可变对象，拷贝后内部对象仍是共享的。
+
+
+
+Python Library Documentation: class list in module builtins
+
+class list(object)
+ |  list(iterable=(), /)
+ |
+ |  Built-in mutable sequence.
+ |
+ |  If no argument is given, the constructor creates a new empty list.
+ |  The argument must be an iterable if specified.
+ |
+ |  Methods defined here:
+ |
+ |  __add__(self, value, /)
+ |      Return self+value.
+ |
+ |  __contains__(self, key, /)
+ |      Return bool(key in self).
+ |
+ |  __delitem__(self, key, /)
+ |      Delete self[key].
+ |
+ |  __eq__(self, value, /)
+ |      Return self==value.
+ |
+ |  __ge__(self, value, /)
+ |      Return self>=value.
+ |
+ |  __getattribute__(self, name, /)
+ |      Return getattr(self, name).
+ |
+ |  __getitem__(self, index, /)
+ |      Return self[index].
+ |
+ |  __gt__(self, value, /)
+ |      Return self>value.
+ |
+ |  __iadd__(self, value, /)
+ |      Implement self+=value.
+ |
+ |  __imul__(self, value, /)
+ |      Implement self*=value.
+ |
+ |  __init__(self, /, *args, **kwargs)
+ |      Initialize self.  See help(type(self)) for accurate signature.
+ |
+ |  __iter__(self, /)
+ |      Implement iter(self).
+ |
+ |  __le__(self, value, /)
+ |      Return self<=value.
+ |
+ |  __len__(self, /)
+ |      Return len(self).
+ |
+ |  __lt__(self, value, /)
+ |      Return self<value.
+ |
+ |  __mul__(self, value, /)
+ |      Return self*value.
+ |
+ |  __ne__(self, value, /)
+ |      Return self!=value.
+ |
+ |  __repr__(self, /)
+ |      Return repr(self).
+ |
+ |  __reversed__(self, /)
+ |      Return a reverse iterator over the list.
+ |
+ |  __rmul__(self, value, /)
+ |      Return value*self.
+ |
+ |  __setitem__(self, key, value, /)
+ |      Set self[key] to value.
+ |
+ |  __sizeof__(self, /)
+ |      Return the size of the list in memory, in bytes.
+ |
+ |  append(self, object, /)
+ |      Append object to the end of the list.
+ |
+ |  clear(self, /)
+ |      Remove all items from list.
+ |
+ |  copy(self, /)
+ |      Return a shallow copy of the list.
+ |
+ |  count(self, value, /)
+ |      Return number of occurrences of value.
+ |
+ |  extend(self, iterable, /)
+ |      Extend list by appending elements from the iterable.
+ |
+ |  index(self, value, start=0, stop=9223372036854775807, /)
+ |      Return first index of value.
+ |
+ |      Raises ValueError if the value is not present.
+ |
+ |  insert(self, index, object, /)
+ |      Insert object before index.
+ |
+ |  pop(self, index=-1, /)
+ |      Remove and return item at index (default last).
+ |
+ |      Raises IndexError if list is empty or index is out of range.
+ |
+ |  remove(self, value, /)
+ |      Remove first occurrence of value.
+ |
+ |      Raises ValueError if the value is not present.
+ |
+ |  reverse(self, /)
+ |      Reverse *IN PLACE*.
+ |
+ |  sort(self, /, *, key=None, reverse=False)
+ |      Sort the list in ascending order and return None.
+ |
+ |      The sort is in-place (i.e. the list itself is modified) and stable (i.e. the
+ |      order of two equal elements is maintained).
+ |
+ |      If a key function is given, apply it once to each list item and sort them,
+ |      ascending or descending, according to their function values.
+ |
+ |      The reverse flag can be set to sort in descending order.
+ |
+ |  ----------------------------------------------------------------------
+ |  Class methods defined here:
+ |
+ |  __class_getitem__(object, /)
+ |      See PEP 585
+ |
+ |  ----------------------------------------------------------------------
+ |  Static methods defined here:
+ |
+ |  __new__(*args, **kwargs)
+ |      Create and return a new object.  See help(type) for accurate signature.
+ |
+ |  ----------------------------------------------------------------------
+ |  Data and other attributes defined here:
+ |
+ |  __hash__ = None

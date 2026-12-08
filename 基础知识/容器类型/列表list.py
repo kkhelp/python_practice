@@ -73,12 +73,24 @@ def bubble_sort(lt):
         if flag: break
     print(f"本次循环次数：{num}")
 
-s_lt1 = [randint(1, 100) for n in range(10)]
-# s_lt1 = [n for n in range(10)]
-# s_lt1 =
-print(s_lt1, " 排序前")
-bubble_sort(s_lt1)
-print(s_lt1, " 排序后")
+# s_lt1 = [randint(1, 100) for n in range(10)]
+# # s_lt1 = [n for n in range(10)]
+# # s_lt1 =
+# print(s_lt1, " 排序前")
+# bubble_sort(s_lt1)
+# print(s_lt1, " 排序后")
 
+# print(help(list)) # 没有返回值 None
+import inspect
+import pydoc
+# print(list.__doc__)
+# print(inspect.getdoc(list))
+# text = pydoc.render_doc(list)
+# print(text)
+# pydoc.plain() 去掉格式化字符
+# pydoc.render_doc() 获取帮组文本字符串
+# with open("list help.txt", "w", encoding="utf-8") as f:
+#     # f.write(list.__doc__)
+#     f.write(pydoc.plain(pydoc.render_doc(list)))
 
 
