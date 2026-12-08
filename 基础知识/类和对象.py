@@ -25,7 +25,25 @@ class Rectangles(object):
     def get_all_info(self):
         return f"矩形长度：{self.length} 宽度：{self.witch}"
 
-rec = Rectangles(6, 3)
-print(rec.perimeter())
-print(rec.area())
-print(rec.get_all_info())
+# rec = Rectangles(6, 3)
+# print(rec.perimeter())
+# print(rec.area())
+# print(rec.get_all_info())
+
+class Engine:
+    def start(self):
+        print("引擎启动")
+
+class Car:
+    def __init__(self):
+        self.engine = Engine() # 类的组合
+    def start(self):
+        self.engine.start()
+        print("汽车启动")
+
+car = Car()
+car.start()
+
+
+
+

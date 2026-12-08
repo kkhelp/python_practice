@@ -19,7 +19,7 @@ class ListC():
         :param val:
         :return:
         """
-        if idx < 0 or (idx >= cls.length != 0):
+        if idx < 0 or idx >= cls.length != 0:
             raise ValueError("index out of range")
         if cls.length + 1 > cls.MAX_ARRAY_LEN:
             cls.MAX_ARRAY_LEN += 10 # 扩容
@@ -30,7 +30,20 @@ class ListC():
             cls.list_c[idx] = val
         cls.length += 1
 
+    def __str__(self) -> str:
+        str_print = "["
+        for i,n in enumerate(self.list_c):
+            if n is None: continue
+            str_print += str(n) + ", "
+        str_print += "]"
+        return str_print
+
 
 lts1 = ListC()
 lts1.insert(0, "aaa")
-print(lts1.list_c)
+print(lts1)
+
+
+
+
+
