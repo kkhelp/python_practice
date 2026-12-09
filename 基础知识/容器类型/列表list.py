@@ -93,4 +93,7 @@ import pydoc
 #     # f.write(list.__doc__)
 #     f.write(pydoc.plain(pydoc.render_doc(list)))
 
+dict1 = { "name": "张三", "age": 18 }
+print("name" in dict1)
+
 

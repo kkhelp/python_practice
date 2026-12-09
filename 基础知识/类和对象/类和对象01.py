@@ -5,38 +5,39 @@
 """
 import types
 
-# from 基础知识.Others.zfc import age
 
+"""
+def func1(self):
+    print("动态添加实例方法", self.name)
+class Test01:
 
-# def func1(self):
-#     print("动态添加实例方法", self.name)
-# class Test01:
-#
-#     def __init__(self, name, age):
-#         self.name = name
-#         self.age = age
-#     def __str__(self):
-#         return f"[{self.name=}, {self.age=}]"
-#     # 对象的销毁器
-#     def __del__(self):
-#         print(f"__del__调用了...")
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def __str__(self):
+        return f"[{self.name=}, {self.age=}]"
+    # 对象的销毁器
+    def __del__(self):
+        print(f"__del__调用了...")
     # 访问不存在的属性时调用
-    # def __getattr__(self, name):
-    #     if name.startswith('_'):
-    #         raise AttributeError(name)
-    #     print(f"__getattr__被调用 {name}")
-    #     return name
-#     def __getattribute__(self, name):
-#         print(f"__getattribute__被调用，在访问属性：{name}")
-#         return super().__getattribute__(name)
-#
-# t01 = Test01("张三", 16)
-# print(t01)
-# print(t01.color)
-# print(t01.color)
+    def __getattr__(self, name):
+        if name.startswith('_'):
+            raise AttributeError(name)
+        print(f"__getattr__被调用 {name}")
+        self.__dict__[name] = name.upper()
+        return name
+    # def __getattribute__(self, name):
+    #     print(f"__getattribute__被调用，在访问属性：{name}")
+    #     return super().__getattribute__(name)
+
+t01 = Test01("张三", 16)
+print(t01)
+print(t01.color, "第一次访问不存在的实例属性 color")
+print(t01.color, "再次访问实例属性 color")
 # Test01.func1 = types.MethodType(func1, t01)
 # Test01.func1 = func1
 # t01.func1()
+"""
 
 """
 # 定义类
@@ -166,3 +167,13 @@ class Employee:
 # print(btd)
 # el = Employee("张三", btd)
 # print(el)
+
+# 动态添加实例属性、实例方法、类属性、类方法
+# types.MethodType()
+
+# 动态删除
+
+# 限制类的实例属性，不影响类属性
+# __slots__ = [] 列表里指定属性名，表示创建的属性只能包含在__slots__中
+
+
