@@ -330,3 +330,58 @@ print(set({ p1, p2, p3 }))
 # # print(" aa fada  ".strip())
 # ll = [1, 2, 3, 4, 5, 6, 7, 8, 9]
 # print("\n".join(map(lambda x: str(x), ll)))
+
+class Book:
+    def __init__(self, book_id, book_name, book_author, book_price):
+        self.book_id = book_id
+        self.book_name = book_name
+        self.book_author = book_author
+        self.book_price = book_price
+    def __str__(self):
+        return f"编号:{self.book_id} 书名:{self.book_name} 作者:{self.book_author} 价格:{self.book_price}"
+
+class BookManager(list):
+    __slots__ = ()
+    def __init__(self, books_list = None):
+        # self.books_list = list(books_list) if books_list else []
+        super().__init__(books_list if books_list else [])
+        # super().__init__(books_list)
+
+    # def __len__(self):
+    #     return len(self.books_list)
+    # def __getitem__(self, item):
+    #     if isinstance(item, slice):
+    #         return BookManager(self.books_list[item])
+    #     return self.books_list[item]
+    # def __iter__(self):
+    #     return iter(self.books_list)
+    # def __contains__(self, item):
+    #     return item in self.books_list
+    # def exist(self, key = "book_id", value = None):
+    #     """
+    #     根据属性名和属性值判断元素是否存在列表中
+    #     :param value: 属性值
+    #     :param key: 属性名
+    #     :return:  bool
+    #     """
+    #     return value in { getattr(x, key) for x in self.books_list }
+lt1 = [
+    Book(1, "Python", "张三", 88),
+    Book(2, "Java", "李四", 99),
+    Book(3, "C++", "王五", 77),
+    Book(4, "C", "赵六", 66),
+    Book(5, "C#", "孙七", 55),
+]
+# bm = BookManager(lt1)
+bm = BookManager()
+bm[0].book_name = "C"
+print(len(bm), bm[0])
+# bm.append(Book(6, "C", "张三", 88))
+lt1.append(Book(6, "C", "张三", 88))
+for x in bm:
+    print(x)
+print("===================")
+for x in lt1:
+    print(x)
+# print(bm.exist(value=8))
+

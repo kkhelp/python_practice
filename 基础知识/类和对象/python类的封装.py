@@ -76,9 +76,34 @@ print(p3.age, "p3.age")
 p3.age = 25
 print(p3.age, "p3.age")"""
 
-
-
-
+# class Person:
+#     def __init__(self, name = None, age =  None):
+#         self.name = name
+#         self.age = age
+#
+#     @property
+#     def name(self):
+#         return self.__name
+#     @name.setter
+#     def name(self, name):
+#         if name is None:
+#             raise ValueError("姓名不能为空")
+#         self.__name = name
+#
+#     @property
+#     def age(self):
+#         return self.__age
+#
+#     @age.setter
+#     def age(self, age):
+#         if not isinstance(age, int):
+#             raise ValueError("年龄只能为整数")
+#         if age < 0:
+#             raise ValueError("年龄不能为负数")
+#         self.__age = age
+#
+# p = Person("张三", 18)
+# print(p.__dir__())
 
 
 

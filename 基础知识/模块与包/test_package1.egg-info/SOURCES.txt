@@ -1,0 +1,11 @@
+setup.py
+mygraphic/__init__.py
+mygraphic/circle.py
+mygraphic/rectangle.py
+mymath/__init__.py
+mymath/advance_calculate.py
+mymath/basic_arithmetic.py
+test_package1.egg-info/PKG-INFO
+test_package1.egg-info/SOURCES.txt
+test_package1.egg-info/dependency_links.txt
+test_package1.egg-info/top_level.txt

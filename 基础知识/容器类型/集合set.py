@@ -17,17 +17,24 @@
 
 
 # 创建集合
-set1 = { 1,5,9,6 }
-set2 = set("hello")
-set3 = { n ** 2 for n in range(10) }
-print(set1, set2, set3)
+# set1 = { 1,5,9,6 }
+# set2 = set("hello")
+# set3 = { n ** 2 for n in range(10) }
+# print(set1, set2, set3)
 
 # 集合添加元素
-set1.add(5) # 集合不可重复，结果展示无法添加
-print(set1, "set1.add(5)")
-set1.add(100)
-print(set1, "set1.add(100)")
+# set1.add(5) # 集合不可重复，结果展示无法添加
+# print(set1, "set1.add(5)")
+# set1.add(100)
+# print(set1, "set1.add(100)")
 
 # print(help('set'))
 # print(help('dict'))
-print(help('str'))
+# print(help('str'))
+
+# set1 = {10, 20, 30}
+# print(set1.union([40, 50]))
+# print(set1.union("abc"))
+# print(set1.union((1,2,3)))
+# print(set1.union({"name": "张三"})) # 只会添加key
+# print(set1.union([40, 50], "abc", (1,2,3), {"name": "张三"}))

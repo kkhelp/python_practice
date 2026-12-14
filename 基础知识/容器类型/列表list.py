@@ -93,7 +93,23 @@ import pydoc
 #     # f.write(list.__doc__)
 #     f.write(pydoc.plain(pydoc.render_doc(list)))
 
-dict1 = { "name": "张三", "age": 18 }
-print("name" in dict1)
+# dict1 = { "name": "张三", "age": 18 }
+# print("name" in dict1)
+
+# lll = [
+#     { "name": "张三", "age": 18},
+#     { "name": "李四", "age": 18},
+#     { "name": "王五", "age": 18},
+#     { "name": "赵六", "age": 18},
+#     { "name": "孙七", "age": 18},
+# ]
+# lt1 = map(lambda x: x["name"], lll)
+# print(list(lt1))
+
+# lt = [1,2,3,4,5,6,7,8,9,10]
+# lt2 = ["zhangsan", "lisi", "wangwu"]
+# # lt3 = zip(lt, lt2)
+# lt3 = zip(lt2, lt)
+# print(list(lt3))
 
 

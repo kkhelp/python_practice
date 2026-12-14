@@ -145,3 +145,6 @@ def func5(**kwargs):
 def func6(a, *args, **kwargs):
     print(f"{kwargs=},{a=},{args}")
 # func6(3, 5, 100, b=1) # kwargs={'b': 1},a=3,(5, 100)
+
+def add_book() -> None:
+    pass

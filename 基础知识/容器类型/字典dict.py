@@ -24,4 +24,17 @@
 #         dict_str[n] = 1
 # print(dict_str, " dict_str")
 
+dict1 = { "name": "张三", "age": 18 }
+# dict1.update(city="北京", height=1.75) # 添加新的键值对（元素）
+# dict1.update({"city": "北京", "height": 1.75}) # 添加新的键值对（元素）
+# dict1.update(("city", "北京")) # 抛异常
+# dict1.update({ "age": 20 }) # 更新已有键的值
+# print(dict1.get("price")) # 没有的键，返回None
+
+# key存在返回对应value，
+# key不存在返回默认值，并添加键值对
+# print(dict1.setdefault("city", "北京"))
+
+print(dict1)
+
 

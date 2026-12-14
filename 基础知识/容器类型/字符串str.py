@@ -7,22 +7,22 @@
 # str1 = "12"
 # print(bool(''))
 
-str1 = "Hello_Python"
+# str1 = "Hello_Python"
 
 # （1）容器通用操作
 # - 检查元素x是否为容器中的成员：x in container
-print('p' in str1) # False
-print('H' in str1) # True
+# print('p' in str1) # False
+# print('H' in str1) # True
 # print(chr(122))
 # - 获取容器的长度：len(container)
-print(len(str1))
+# print(len(str1))
 # - 遍历容器：for x in container:
-for n in str1:
-    print(n, end=",")
-print()
+# for n in str1:
+#     print(n, end=",")
+# print()
 # - 容器：找最大值max(container)、最小值min(container)
-print(max(str1), " max")
-print(min(str1), " min")
+# print(max(str1), " max")
+# print(min(str1), " min")
 # - 容器元素求累加和：sum(container) 要求元素是数值类型
 # print(sum(str1), " sum") # 非数值类型抛异常 TypeError
 
@@ -46,13 +46,15 @@ print(min(str1), " min")
 """
 字符串常用函数
 """
-str_num = "54684615"
-str2 = "abcsdfabcfgh"
+# str_num = "54684615"
+# str2 = "abcsdfabcfgh"
 # | str.replace(old,new[,max])      | 把将字符串中的old替换成new,如果指定max，则替换不超过max次    |
-print(str2.replace("a", "0"))
-print(str2.replace("a", "0", 1))
+# print(str2.replace("a", "0"))
+# print(str2.replace("a", "0", 1))
 # | ----------------------------------- | ------------------------------------------------------------ |
 # | str.split([x][,n])              | 按x分隔字符串，默认按任何空白字符串分隔并在结果中丢弃空字符串。可指定最大分隔次数 |
+# str1 = "abcdefghijklmnopqrstuvwxyz"
+# print(str1.split('b'))
 # | str.rsplit([x][,n])             | 与split()类似，从右边开始分隔                                |
 # | x.join(seq)                     | 以x作为分隔符，将序列中所有的字符串合并为一个新的字符串      |
 # | str.strip([x])                  | 截掉字符串两边的空格或指定字符                               |
@@ -77,27 +79,35 @@ print(str2.replace("a", "0", 1))
 # | str.endswith(x[,start][,end])   | 检查字符串是否以x结尾，可指定字符串开始结束范围              |
 # | str.isspace()                   | 检查字符串是否非空且只包含空白                               |
 
+# str2 = "{a}bcdefghijklmnopqrstuvw{xyz}"
+# new_str2 = str2.format_map({"a": '97', "xyz": "99"})
+# # print(new_str2[0])
+# print(new_str2)
 
-str1 = "abc"
+# text = "hello-world-python"
+# partition_result = text.partition('-')
+# print(f"'{text}' 以 '-' 分割 = {partition_result}")
+
+# str1 = "abc"
 # str.center()
-new_str1 = str1.center(10, "=")
+# new_str1 = str1.center(10, "=")
 # 字符串居中对齐，其余位置填充指定符号
-print(new_str1, "|str.center ") # ===abc====
+# print(new_str1, "|str.center ") # ===abc====
 
 
 """
 字符串练习
 """
-from collections import Counter
+# from collections import Counter
 # 找到一个字符串中出现字数最多的字符
-l_str = "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character."
-new_str = l_str.replace(" ", "").lower()
-print(new_str)
+# l_str = "I have a dream that my four little children will one day live in a nation where they will not be judged by the color of their skin but by the content of their character."
+# new_str = l_str.replace(" ", "").lower()
+# print(new_str)
 # 只能找到第一个匹配项
 # print(max(new_str, key=new_str.count), new_str.count('e'))
 
 # 使用现成的方法，获取每个字符出现的次数，然后 most_common 获取出现最多次数的字符列表
-print(Counter(new_str).most_common(1))
+# print(Counter(new_str).most_common(1))
 
 # max_str_list = []
 # max_num = 0
