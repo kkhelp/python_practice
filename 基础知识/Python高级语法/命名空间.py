@@ -46,6 +46,7 @@ def func1():
     # 使用global，函数内使用var1，指向的是全局变量的var1
     # global var1
     # 不使用global，修改var1时，var1只能识别成函数内部的局部变量
+    # nonlocal var1 # 必须指向函数体内的变量 SyntaxError: no binding for nonlocal 'var1' found
     var1 = "def"
     pass
 
