@@ -5,7 +5,7 @@
 常见的容器类型有：
 列表list、tuple元组、字符串str、字典dict、集合set、字节数组bytearray、范围range
 """
-from 基础知识 import custom_defs
+from 基础知识.Python函数 import custom_defs
 
 """
 容器的通用操作

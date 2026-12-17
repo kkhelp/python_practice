@@ -16,7 +16,6 @@ global关键字：用以修改全局作用域的变量
 nonlocal关键字：修改外层作用域的变量
 类作用域不参与global和nonlocal的查找链
 """
-# from 基础知识.Others.算术运算符 import var4
 
 var1 = "abc"
 var2 = [1, 2, 3]

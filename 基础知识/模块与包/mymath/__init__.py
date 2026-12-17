@@ -6,3 +6,4 @@
 # 在__init__中导入指定模块
 # 使导入当前包时，自动导入子模块
 from . import basic_arithmetic, advance_calculate
+# from . import basic_arithmetic

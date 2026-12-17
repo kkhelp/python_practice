@@ -112,4 +112,16 @@ import pydoc
 # lt3 = zip(lt2, lt)
 # print(list(lt3))
 
+"""
+创建：列表推导式
+[表达式 for x in 可迭代容器 [过滤条件]]
+append(val) 列表末尾插入
+insert(idx, val) 列表指定索引插入元素
+extend(iterable) iterable中的元素依次插入列表末尾
+pop() 删除末尾元素
+pop(idx) 删除指定索引元素
+remove(val) 列表删除指定元素
+del list[idx] del语句删除
+clear() 删除所有元素
+"""
 

@@ -13,6 +13,7 @@
 
 """
 
+"""
 import sys
 
 # 通过 包.模块名 导入包中的模块
@@ -39,3 +40,7 @@ from mygraphic.circle import area as circle_area
 print(circle.area(3))
 print(rectangle.perimeter(10, 15))
 print(circle_area(10))
+"""
+# from mymath import *
+
+# print(advance_calculate.my_power(5, 9))

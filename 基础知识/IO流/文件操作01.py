@@ -14,6 +14,7 @@
 import os
 import shutil
 from fileinput import close
+from functools import reduce
 from pathlib import Path
 
 
@@ -106,5 +107,72 @@ def get_dir_size():
 # fl = os.walk(r"D:\Ahsnagkewenjian_sgg\一、Python课程")
 # get_dir_size()
 
-print()
+def test_file01():
+    with open("test01.txt", "w", encoding="utf-8") as f:
+        # f.write("你好\nhello") # 写入数据
+        # 可以使用序列传值
+        # f.writelines("你好\nhello")
+        # f.writelines(["你好\n", "hello", "张三", "张三"])
+        # 序列元素必须是 str 类型
+        # f.writelines(("你好\n", "Hi", "张三", "100"))
+        pass
 
+def test_file02():
+    with open("test01.txt", "w", encoding="utf-8") as f:
+        print(f.writable()) # 文件是否可写
+
+def test_file03():
+    with open("test01.txt", "r", encoding="utf-8") as f:
+        # f.seek(10)
+        print(f.read())
+def test_file04():
+    # print(os.getcwd())
+    # os.rename("test01.txt", "test01_rename.txt")
+    # os.remove("test01_rename.txt")
+    # os.mkdir("test_dir") # 创建目录
+    # os.makedirs("test_dir/test_two_dir/test_three_dir") # 递归创建目录
+    # os.chdir("./test_dir/test_two_dir/test_three_dir")
+    # print(os.getcwd())
+    # os.rmdir("./test_dir/test_two_dir/test_three_dir")
+    # os.removedirs("./test_dir/test_two_dir")
+    pass
+
+def test_file05():
+    cur_path = os.getcwd()
+    # print(os.path.basename(cur_path))
+    # print(os.path.dirname(cur_path))
+    # for e in os.path.split(cur_path):
+    #     print(e)
+    # print(os.path.splitext(cur_path))
+    # print(os.path.isfile(cur_path))
+    # print(os.path.isdir(cur_path))
+    # print(os.path.getsize(cur_path))
+    # walk_dir = os.walk(cur_path)
+    # print(walk_dir)
+    # for e in walk_dir:
+    #     print(e)
+    # d1 = os.path.dirname(cur_path)
+    # print(d1)
+    # for e in os.listdir(d1):
+    #     print(e)
+    # all_size = 0
+    # for a, b, c in os.walk(d1):
+    #     for fn in c:
+    #         fp = os.path.join(a, fn)
+    #         if os.path.isfile(fp):
+    #             all_size += os.path.getsize(fp)
+    #         print(fp)
+    #     # print(a, c)
+    # print(all_size)
+    # 计算当前目录的上一级目录下所有文件的总大小
+    files_size = reduce(lambda a, b: a + os.path.getsize(b), [os.path.join(dir, f) for dir, dirs, files in
+     os.walk(os.path.dirname(os.getcwd())) for f in files], 0)
+    print(files_size)
+
+    pass
+
+# test_file01()
+# test_file02()
+# test_file03()
+# test_file04()
+test_file05()

@@ -36,7 +36,7 @@ class Customer:
         return None
 
     def __str__(self):
-        return f"Id: {self.cid}, Name: {self.name}, Age: {self.age}, Phone: {self.phone}, Email: {self.email}"
+        return f"Id: {self.cid:<5}, Name: {self.name:<5}, Age: {self.age:<5}, Phone: {self.phone:<15}, Email: {self.email:<10}"
 
 # 客户管理类
 class CustomerManagement:
